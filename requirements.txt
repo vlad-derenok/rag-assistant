@@ -1,0 +1,12 @@
+fastapi
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+weaviate-client>=3.26.7,<4.0.0
+python-dotenv
+pydantic
+gradio
+beautifulsoup4
+lxml
+requests
